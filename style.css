@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  transition: 0.4s;
+}
+
+/*  Dark Theme */
+body.dark {
+  background: linear-gradient(135deg, #0f1b2d, #1f2f45);
+  color: #dfe6ee;
+}
+
+/*  Light Theme */
+body.light {
+  background: linear-gradient(135deg, #ffffff, #e6e6e6);
+  color: #222;
+}
+
+#themeToggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.wrapper {
+  width: 60vw;
+  max-width: 800px;
+  position: relative;
+}
+
+textarea {
+  width: 100%;
+  height: 180px;
+  padding: 25px;
+  font-size: 28px;
+  border-radius: 18px;
+  outline: none;
+  resize: none;
+  transition: 0.3s;
+}
+
+/* Dark textarea */
+body.dark textarea {
+  color: #dfe6ee;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Light textarea */
+body.light textarea {
+  color: #222;
+  background: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+textarea::placeholder {
+  color: #888;
+}
+
+.counter {
+  position: absolute;
+  right: 10px;
+  bottom: -45px;
+  font-size: 40px;
+}
+
+body.dark .counter {
+  color: #cfd8e3;
+  text-shadow: 2px 2px 4px #000;
+}
+
+body.light .counter {
+  color: #333;
+}
